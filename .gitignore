@@ -1,0 +1,5 @@
+.firebase/
+.omc/
+.claude/
+node_modules/
+nul
